@@ -1,0 +1,21 @@
+{
+  "name": "chat_app",
+  "version": "1.0.0",
+  "description": "A modern, full-stack real-time chat application with **Two-Factor Authentication (2FA)** using OTP, built with the MERN stack, Socket.IO, and beautiful UI components.",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix frontend && npm install --prefix backend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vedantvaibhav10/Chatty---A-Real-Time-Chat-Application.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vedantvaibhav10/Chatty---A-Real-Time-Chat-Application/issues"
+  },
+  "homepage": "https://github.com/vedantvaibhav10/Chatty---A-Real-Time-Chat-Application#readme"
+}
